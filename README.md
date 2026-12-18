@@ -8,6 +8,18 @@ This project explores that problem using the CIC-IDS2017 dataset. It compares a 
 
 The project is organized as a series of Jupyter notebooks, from the initial dataset analysis to the final comparison of results.
 
+## Research Paper
+
+**Title:** Knowledge Retention and Recovery in Network Intrusion Detection under Recurring Concept Drift
+
+**Author:** Hariprasad Reddy
+
+**Affiliation:** SIES (Nerul) College of Arts, Science and Commerce, Navi Mumbai
+
+As part of this project, I prepared a research paper examining how continual learning strategies retain previously learned attack patterns while adapting to new ones. The paper presents the research methodology, experimental design, comparative results, and findings on knowledge retention and recovery.
+
+[Read the Full Research Paper (PDF)](paper/Research_Paper.pdf)
+
 ## Research objectives
 
 - Examine how a static classifier responds when previously unseen attack classes are introduced.
