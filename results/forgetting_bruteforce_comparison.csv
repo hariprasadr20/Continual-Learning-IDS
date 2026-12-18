@@ -1,0 +1,6 @@
+stage,brute_force_f1
+Initial A,0.9979959919839679
+After B,0.996996996996997
+After C,0.9969909729187563
+A return before recovery,0.9939759036144579
+A return after 1000 samples,0.9959919839679359
